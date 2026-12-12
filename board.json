@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T14:35:04.510Z",
+ "updatedAt": "2026-12-12T14:40:04.976Z",
  "solUsd": 58.16,
  "coins": [
   {
@@ -390,7 +390,7 @@
    "trustGrade": "A",
    "marketCapSol": 4763.2024,
    "marketCapUsd": 277027.85,
-   "volume24hUsd": 28917.48,
+   "volume24hUsd": 28470.32,
    "url": "https://higher.fun/coin/7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
    "isNsm": false
   },
@@ -583,7 +583,7 @@
    "imageUri": "https://tan-hilarious-tarantula-475.mypinata.cloud/ipfs/bafkreib3vyboxnnewbpzsggpv766bt6cag4dhbhno3xxwbvcfu4yeeyppa",
    "status": "graduated",
    "createdAt": "2026-11-04T21:25:45.000Z",
-   "trustGrade": "D",
+   "trustGrade": "C",
    "marketCapSol": 39.3096,
    "marketCapUsd": 2286.25,
    "volume24hUsd": 476.42,
