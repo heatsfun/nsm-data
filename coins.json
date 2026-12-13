@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T06:00:04.877Z",
+ "updatedAt": "2026-12-13T06:05:04.268Z",
  "solUsd": 58.015,
  "coins": [
   {
@@ -390,7 +390,7 @@
    "trustGrade": "A",
    "marketCapSol": 4330.7697,
    "marketCapUsd": 251249.6,
-   "volume24hUsd": 6932,
+   "volume24hUsd": 6709.7,
    "url": "https://higher.fun/coin/7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
    "isNsm": false
   },
