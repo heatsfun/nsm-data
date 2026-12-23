@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:00:06.205Z",
+ "updatedAt": "2026-12-23T19:05:05.673Z",
  "solUsd": 59.49,
  "coins": [
   {
@@ -362,7 +362,7 @@
    "trustGrade": "A",
    "marketCapSol": 7.4635,
    "marketCapUsd": 444,
-   "volume24hUsd": 14.8,
+   "volume24hUsd": 0,
    "url": "https://higher.fun/coin/7ciLtChgZYwSSYmRQBQcrA8JnwzNfQ5EGSzKF5XEdNVn",
    "isNsm": false
   },
@@ -376,7 +376,7 @@
    "trustGrade": "A",
    "marketCapSol": 9.675,
    "marketCapUsd": 575.57,
-   "volume24hUsd": 14.9,
+   "volume24hUsd": 0,
    "url": "https://higher.fun/coin/6e7HJV6rRUtbfsA7oeRDgLP55n7PjeyrcJ9UGzQZhigh",
    "isNsm": false
   },
@@ -390,7 +390,7 @@
    "trustGrade": "A",
    "marketCapSol": 2422.4582,
    "marketCapUsd": 144112.04,
-   "volume24hUsd": 12159.17,
+   "volume24hUsd": 12149.06,
    "url": "https://higher.fun/coin/7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
    "isNsm": false
   },
